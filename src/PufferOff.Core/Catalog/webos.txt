@@ -1,0 +1,32 @@
+# kind | id | category | risk | label | note | value
+# setting: id = category:key, value = wanted value (settingsservice). Only keys the TV reports are shown; each write is read back.
+setting|option:livePlus|acr|safe|Live Plus (ACR): off|LG's automatic content recognition switch|off
+setting|general:lmt|ads|safe|Limit ad tracking: on|Ads become generic|on
+setting|general:adCookie|ads|safe|Ad cookie: off|Advertising identifier cookie|off
+setting|general:homePromotion|ads|safe|Home promotion: off|Promoted tiles on Home|off
+setting|general:screenSaverAd|ads|safe|Screen saver ads: off|Adverts in the screen saver|off
+setting|other:contentRecommendation|ads|safe|Content recommendation: off|Recommended rows|off
+setting|option:livePromotion|ads|safe|Live promotion: off|Promotions over live TV|off
+setting|option:webOSPromotionVideo|ads|safe|webOS promotion video: off|Promotional clips|off
+setting|general:aiNudge|ads|safe|Smart tips (nudges): off|Pop-up tips and promotions|off
+setting|general:welcomeFeature|ads|safe|Welcome feature: off|Welcome and promotion screens|off
+setting|general:sportsAlarm|ads|safe|Sports alerts: off|Sports pop-ups|off
+setting|option:hbbTvDnt|telemetry|safe|HbbTV do not track: on|Asks broadcasters not to track|on
+setting|option:hbbTvDeviceId|telemetry|safe|HbbTV device ID: off|Broadcasters no longer get a device ID|off
+setting|option:hbbTV|telemetry|caution|HbbTV: off|Red-button broadcaster apps stop working|off
+setting|option:usageCare|telemetry|safe|Usage care: off|Usage reporting|false
+setting|option:thirdPartyCookie|telemetry|safe|Third-party cookies: off|Browser and web-app tracking|off
+setting|option:voiceAllowed|voice|caution|Voice agreement: off|Voice search stops working|false
+
+# service: id = upstart/systemd unit (root only). Stopped now and again at each boot by PufferOff's start-up hook.
+service|acr|acr|safe|ACR service|Stops the content recognition engine|
+service|acr2|acr|safe|ACR service (acr2)|Stops the content recognition engine|
+service|contentminer|acr|safe|Content miner|Content analysis service|
+service|objectdetection|acr|safe|Object detection|Picture analysis service|
+service|adoverlay|ads|safe|Ad overlay|Adverts drawn over the picture|
+service|remotediag|telemetry|safe|Remote diagnostics|LG remote diagnostics|
+service|rdxd|telemetry|safe|Crash and analytics reports|Builds reports for upload|
+service|service-logger|telemetry|safe|Usage logger|Records foreground apps and inputs|
+service|dmost|telemetry|safe|LG Channels beacons|Viewing beacons|
+service|ninfod|telemetry|safe|IPv6 node information|Answers host queries from the network|
+service|iot-client|telemetry|caution|ThinQ IoT client|The LG ThinQ app stops working|

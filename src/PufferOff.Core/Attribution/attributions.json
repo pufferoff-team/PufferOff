@@ -1,0 +1,217 @@
+{
+  "checked": "2026-12-01",
+  "intro": "PufferOff stands on work that other people did first and shared openly. Thank you to everyone listed here. None of them made, reviewed or endorses PufferOff, so please report its problems to PufferOff and not to them.",
+  "sections": [
+    {
+      "title": "Work reused in PufferOff",
+      "note": "Data, patterns or protocol details from these projects are part of PufferOff, under the licenses shown.",
+      "entries": [
+        {
+          "name": "CleanYourTV",
+          "by": "Gathin and contributors",
+          "license": "MIT",
+          "url": "https://github.com/Gathin23/cleanyourtv",
+          "site": "https://cleanyour.tv/",
+          "licenseFile": "cleanyourtv.txt",
+          "usedFor": "Package findings from about 520 TV models, the pattern that protects Android core packages, the ideas behind the home screen, input and Wi-Fi guards, menu paths, and lists of servers to block or keep."
+        },
+        {
+          "name": "Android TV Debloat Toolkit",
+          "by": "seun-novodev",
+          "license": "MIT",
+          "url": "https://github.com/seun-novodev/android-tv-debloat-toolkit",
+          "licenseFile": "android-tv-debloat-toolkit.txt",
+          "usedFor": "TCL package names and risk ratings."
+        },
+        {
+          "name": "own-your-glass",
+          "by": "Julio Ferrero and contributors",
+          "license": "MIT",
+          "url": "https://github.com/JulioFerrero/own-your-glass",
+          "licenseFile": "own-your-glass.txt",
+          "usedFor": "LG privacy setting names, the LG services that are safe to stop, and LG advertising and telemetry servers."
+        },
+        {
+          "name": "LG Debloat",
+          "by": "Chris Titus Tech and contributors",
+          "license": "MIT",
+          "url": "https://github.com/ChrisTitusTech/lg-debloat",
+          "licenseFile": "lg-debloat.txt",
+          "usedFor": "LG home screen promotion settings and LG firmware update servers."
+        },
+        {
+          "name": "Native Tv",
+          "by": "Native Tv contributors and Rory Gallagher",
+          "license": "MIT",
+          "url": "https://github.com/ihtisham1211/native-tv",
+          "licenseFile": "native-tv.txt",
+          "usedFor": "How LG's screen recognition is controlled, and which LG servers must stay reachable."
+        },
+        {
+          "name": "webos-unclutter",
+          "by": "sonodima",
+          "license": "MIT",
+          "url": "https://github.com/sonodima/webos-unclutter",
+          "licenseFile": "webos-unclutter.txt",
+          "usedFor": "What individual LG servers do."
+        },
+        {
+          "name": "bscpylgtv",
+          "by": "chros73, Dennis Karpienski and contributors",
+          "license": "MIT",
+          "url": "https://github.com/chros73/bscpylgtv",
+          "licenseFile": "bscpylgtv.txt",
+          "usedFor": "The LG pairing request, and the way to reach a setting through an on-screen alert."
+        }
+      ]
+    },
+    {
+      "title": "Projects and research learned from",
+      "note": "PufferOff contains no code from these. They taught it how TVs behave.",
+      "entries": [
+        {
+          "name": "webOS Homebrew",
+          "by": "The webOS Brew team",
+          "license": "MIT (Homebrew Channel)",
+          "url": "https://github.com/webosbrew/webos-homebrew-channel",
+          "site": "https://www.webosbrew.org/",
+          "usedFor": "Root SSH on LG TVs and where start-up scripts go."
+        },
+        {
+          "name": "TizenTube",
+          "by": "Reis Can and contributors",
+          "license": "GPL-3.0",
+          "url": "https://github.com/reisxd/TizenTube",
+          "usedFor": "What ad-free YouTube needs on each Tizen version. TizenTube is not included."
+        },
+        {
+          "name": "TizenBrew",
+          "by": "Reis Can and contributors",
+          "license": "GPL-3.0",
+          "url": "https://github.com/reisxd/TizenBrew",
+          "usedFor": "How Developer Mode and the debug connection interact on a Samsung TV. TizenBrew is not included."
+        },
+        {
+          "name": "TizenBrew Installer",
+          "by": "Reis Can and contributors",
+          "license": "GPL-3.0",
+          "url": "https://github.com/reisxd/TizenBrewInstaller",
+          "usedFor": "Which Samsung install steps and certificates each Tizen version expects. It is not included."
+        },
+        {
+          "name": "samsung-tv-ws-api",
+          "by": "xchwarze and contributors",
+          "license": "LGPL-3.0",
+          "url": "https://github.com/xchwarze/samsung-tv-ws-api",
+          "usedFor": "Samsung app IDs and what the network API offers."
+        },
+        {
+          "name": "Vizio SmartCast API",
+          "by": "exiva and contributors",
+          "license": "No license stated",
+          "url": "https://github.com/exiva/Vizio_SmartCast_API",
+          "usedFor": "Documentation of Vizio's pairing and settings calls."
+        },
+        {
+          "name": "LG TV Ad Block",
+          "by": "Hugo Batista",
+          "license": "GPL-3.0",
+          "url": "https://github.com/hugobatista/lg-tv-ad-block",
+          "usedFor": "Read to compare which LG servers are safe to block. Its list is not included."
+        },
+        {
+          "name": "LG TV Block Mini-How-to",
+          "by": "wendell, Level1Techs Forums",
+          "license": "Forum post",
+          "url": "https://forum.level1techs.com/t/lg-tv-block-mini-how-to/255178",
+          "usedFor": "Why LG's hosts table has to be replaced at every start-up. Its script is not included."
+        },
+        {
+          "name": "Watching the Watchers",
+          "by": "Ilgar Mammadov, Het Rutul Joshi, Daniel J. Dubois and David Choffnes, Northeastern University",
+          "license": "CC BY-NC-ND 4.0",
+          "url": "https://github.com/IlgarNEU/Watching-the-Watchers",
+          "usedFor": "Research into which services do screen recognition on smart TVs, cited by CleanYourTV. Its files are not included."
+        },
+        {
+          "name": "Rufus",
+          "by": "Pete Batard",
+          "license": "GPL-3.0",
+          "url": "https://github.com/pbatard/rufus",
+          "site": "https://rufus.ie/",
+          "usedFor": "The example for a small, plain Windows tool that puts function first."
+        }
+      ]
+    },
+    {
+      "title": "Software inside PufferOff.exe",
+      "note": "",
+      "entries": [
+        {
+          "name": ".NET 10 runtime",
+          "by": ".NET Foundation and contributors",
+          "license": "MIT",
+          "url": "https://github.com/dotnet/runtime",
+          "licenseFile": "dotnet-runtime.txt",
+          "usedFor": "Runs the app. Also covers ProtectedData and the Microsoft.Extensions libraries."
+        },
+        {
+          "name": "Windows Forms",
+          "by": ".NET Foundation and contributors",
+          "license": "MIT",
+          "url": "https://github.com/dotnet/winforms",
+          "licenseFile": "winforms.txt",
+          "usedFor": "The windows and controls."
+        },
+        {
+          "name": "SSH.NET 2026.0.1",
+          "by": "Renci, Oleg Kapeljushnik, Gert Driesen and contributors",
+          "license": "MIT",
+          "url": "https://github.com/sshnet/SSH.NET",
+          "licenseFile": "ssh-net.txt",
+          "usedFor": "SSH connections to rooted LG TVs."
+        },
+        {
+          "name": "Bouncy Castle 2.7.0",
+          "by": "The Legion of the Bouncy Castle",
+          "license": "MIT",
+          "url": "https://github.com/bcgit/bc-csharp",
+          "site": "https://www.bouncycastle.org/download/bouncy-castle-c/",
+          "licenseFile": "bouncycastle.txt",
+          "usedFor": "Cryptography used by SSH.NET."
+        },
+        {
+          "name": "ISRG Root X1 and X2 certificates",
+          "by": "Internet Security Research Group (Let's Encrypt)",
+          "license": "Public root certificates",
+          "url": "https://letsencrypt.org/certificates/",
+          "licenseFile": "isrg-roots.txt",
+          "usedFor": "Can be added to TVs older than Android 7 that do not have them."
+        }
+      ]
+    },
+    {
+      "title": "Used from your PC, not included",
+      "note": "",
+      "entries": [
+        {
+          "name": "Android SDK Platform-Tools (adb)",
+          "by": "Google",
+          "license": "Android SDK License",
+          "url": "https://developer.android.com/tools/releases/platform-tools",
+          "usedFor": "Talks to Android TV, Google TV and Fire TV. You download it from Google yourself."
+        }
+      ]
+    },
+    {
+      "title": "Design",
+      "note": "The idea, requirements and real-TV findings come from the project's owner. PufferOff was built from them with Claude Code (Anthropic).",
+      "entries": []
+    },
+    {
+      "title": "Trademarks",
+      "note": "Samsung, Tizen, LG, webOS, Sony, BRAVIA, Amazon, Fire TV, Google TV, Android TV, Roku, Vizio, Hisense, VIDAA, YouTube and other names belong to their owners. They are used only to say which TVs PufferOff works with.",
+      "entries": []
+    }
+  ]
+}

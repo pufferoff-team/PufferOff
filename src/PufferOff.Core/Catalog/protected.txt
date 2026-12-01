@@ -1,0 +1,21 @@
+# package or regex (starts with ^) | reason
+^(android|android\.ext\.(services|shared)|com\.(google\.)?android\.sdksandbox|com\.android\.location\.fused|com\.android\.systemui|com\.android\.shell|com\.android\.phone|com\.android\.settings|com\.android\.tv\.settings|com\.(google\.)?android\.(permissioncontroller|packageinstaller|ext\.services|ext\.shared|modulemetadata)|com\.google\.android\.overlay\.modules.*|com\.cltv\.mal|com\.mediatek\.(tis|tv\.service|tv\.agent))$|Android core: the TV may not boot without it
+^com\.android\.providers\.(?!(calendar|contacts|userdictionary|blockednumber)$).*|System database
+^com\.google\.android\.(gms|gsf|webview)$|Google services that most apps need
+^com\.android\.(vending|bluetooth|nfc|keychain|certinstaller|networkstack.*|wifi.*|server\..*|inputdevices|externalstorage|webview)$|System component
+^com\.google\.android\.(networkstack.*|ext\.(services|shared)|inputmethod\.latin|tv\.remote\.pairing.*)$|System component
+^(com\.)?.*\.overlay(\..*)?$|Theme overlay: nothing to gain
+^com\.mediatek\.(tvinput|wwtv\..*|inputservice.*)$|HDMI inputs and tuner
+^com\.(tcl\.framework\.custom|tcl\.tv|tcl\.tvinput.*|tcl\.suspension|vt\.tv\.input|mstar\.tv\.service|realtek\..*tvinput.*|droidlogic\.tvinput)$|HDMI inputs and tuner
+^org\.droidtv\.(playtv|tunerservice|tvsystemui|contentexplorer|settings.*|euinstallertc|zapster)$|Philips TV functions
+^com\.sony\.dtv\.(tvinput.*|tvx|hdmi.*|networkapp\.servicechangenotification|settings.*)$|Sony TV functions
+^com\.nvidia\.(blakepairing|bluetooth.*|shieldtech\.accessoryui|ControllerMapper|NvCPLSvc|nvaudiosvc|avsync|packagemanagerservice|shield\.remote\.server)$|Shield remote, controller or audio
+com.amazon.firelauncher|Fire OS home screen
+com.amazon.tv.launcher|Fire TV home: Amazon protects it and there is no replacement
+com.amazon.imp|Fire TV home goes blank without it
+com.amazon.tv.developer.dataservice|Remote app buttons silently stop working without it
+^com\.amazon\.(logan|tigris|ale|firebat|vizzini|venezia|tv\.settings.*|device\.metrics|device\.crashmanager|device\.logmanager|device\.rdmapplication|client\.metrics|ftvads\.deeplinking|tv\.csapp|device\.software\.ota.*|tv\.oobe|whisperlink\.core\.android|tcomm.*|tv\.ime|tv\.devicecontrol.*|webview.*|imdb\.service)$|Fire OS needs it or protects it
+com.fireos.usagestats.proxy|Protected by Fire OS
+com.google.android.devicelockcontroller|Protected by Android
+com.dolby.android.audio.service|Audio processing
+^.*\.(factory|fac|factorymenu|factorymanager)(\..*)?$|Factory menu: opening or changing it can disable inputs

@@ -1,0 +1,6 @@
+ISRG Root X1 and ISRG Root X2 are public root certificates of the Internet Security Research Group,
+the non-profit behind Let's Encrypt. They are included unchanged, as published at
+https://letsencrypt.org/certificates/. They are certificates, not software; no copyright is claimed on them here.
+
+ISRG Root X1  SHA-256 96BCEC06264976F37460779ACF28C5A7CFE8A3C0AAE11A8FFCEE05C0BDDF08C6
+ISRG Root X2  SHA-256 69729B8E15A86EFC177A57AFB7171DFC64ADD28C2FCA8CF1507E34453CCB1470

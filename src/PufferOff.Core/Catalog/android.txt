@@ -1,0 +1,349 @@
+# package | category | risk | label | note [| flags]
+# categories: ads acr telemetry voice cast preload streaming home updates
+# risk: safe = disabled on many sets without side effects; caution = you lose the named feature; expert = can affect TV functions
+# flags: never:<tag> hides the entry on devices with that tag (firetv, shield, sony, tcl, philips ...); only:<tag> shows it only there
+# Only packages that are actually installed on the connected TV are shown.
+
+## Google / Android
+com.google.android.tvrecommendations|ads|safe|Google TV recommendations|Promoted rows on the Android TV home screen|never:shield
+com.google.android.leanbacklauncher.recommendations|ads|safe|Leanback recommendations|Recommendation row on older Android TV home screens
+android.autoinstalls.config.google.gtvpai|ads|safe|Google partner auto-install|Silently installs promoted partner apps
+android.autoinstalls.config.google.sabrina|ads|safe|Chromecast auto-install|Silently installs promoted partner apps
+com.android.adservices.api|ads|safe|Android AdServices|Privacy Sandbox ad targeting and measurement
+com.google.android.adservices.api|ads|safe|Google AdServices|Privacy Sandbox ad targeting and measurement
+com.android.ext.adservices.api|ads|safe|AdServices (extension)|Privacy Sandbox ad targeting on older Android
+com.google.android.ext.adservices.api|ads|safe|Google AdServices (extension)|Privacy Sandbox ad targeting on older Android
+com.google.android.partnersetup|ads|safe|Google Partner Setup|Partner attribution and referral pings
+com.android.ondevicepersonalization.services|telemetry|safe|On-device personalisation|Feeds ad and content personalisation
+com.google.android.ondevicepersonalization.services|telemetry|safe|On-device personalisation (Google)|Feeds ad and content personalisation
+com.android.federatedcompute.services|telemetry|safe|Federated compute|Trains Google models with on-device usage
+com.google.android.federatedcompute|telemetry|safe|Federated compute (Google)|Trains Google models with on-device usage
+com.google.android.feedback|telemetry|safe|Google Feedback|Crash and feedback reports to Google
+com.android.tv.feedbackconsent|telemetry|safe|Feedback consent|Bug report consent and collection
+com.google.android.tv.bugreportsender|telemetry|safe|Bug report sender|Uploads bug reports
+com.google.android.tv.remotecontrol.logging|telemetry|safe|Remote usage logging|Records remote control usage
+com.google.android.apps.tv.netoscope|telemetry|safe|Google TV network diagnostics|Network quality reporting
+com.google.android.onetimeinitializer|preload|safe|One-time initializer|First-boot helper, no longer needed
+com.google.android.syncadapters.calendar|preload|safe|Calendar sync|Unused on a TV
+com.google.android.syncadapters.contacts|preload|caution|Contacts sync|Unused on most TVs
+com.google.android.apps.nbu.smartconnect.tv|preload|safe|Smart Connect data saver|Google data-saver VPN helper
+com.google.android.play.games|preload|safe|Google Play Games|Game profiles
+com.google.android.videos|preload|safe|Google Play Movies / Google TV app|Old video store
+com.google.android.youtube.tvmusic|streaming|safe|YouTube Music|Music app
+com.google.android.music|preload|safe|Google Play Music|Discontinued app
+com.google.android.tvtutorials|preload|safe|TV tutorials|Onboarding videos
+com.google.android.apps.tachyon|preload|safe|Google Duo / Meet|Video calling
+com.android.printspooler|preload|safe|Print spooler|Printing, unused on a TV
+com.android.bips|preload|safe|Built-in print service|Printing, unused on a TV
+com.android.printservice.recommendation|preload|safe|Print recommendations|Printing, unused on a TV
+com.android.dreams.basic|preload|caution|Basic screensaver|You lose the stock colour screensaver
+com.android.egg|preload|safe|Android easter egg|Not needed
+com.android.protips|preload|safe|Home tips widget|Not needed
+com.android.traceur|telemetry|safe|System tracing|Developer trace recorder
+com.android.cts.ctsshim|preload|safe|CTS shim|Test stub
+com.android.cts.priv.ctsshim|preload|safe|CTS privileged shim|Test stub
+com.android.wallpaperbackup|preload|safe|Wallpaper backup|Not needed
+com.android.wallpaper.livepicker|preload|safe|Live wallpaper picker|Not needed
+com.android.sharedstoragebackup|preload|safe|Shared storage backup|Not needed
+com.android.backupconfirm|preload|safe|Backup confirmation|Legacy adb backup dialog
+com.android.healthconnect.controller|preload|safe|Health Connect|Unused on a TV
+com.android.health.connect.backuprestore|preload|safe|Health Connect backup|Unused on a TV
+com.android.hotspot2.osulogin|preload|safe|Hotspot sign-up|Carrier Wi-Fi sign-up
+com.android.camera2|preload|caution|Camera app|Only useful with a USB camera
+com.android.gallery3d|preload|caution|Gallery|Photo viewer
+com.android.music|preload|caution|Music player|Local music player
+com.google.android.marvin.talkback|preload|caution|TalkBack|Screen reader; keep it if anyone needs it
+com.google.android.katniss|voice|caution|Google Assistant / voice search|Remote mic button and voice search stop working
+com.google.android.tv.assistant|voice|caution|Google Assistant (TV)|Assistant features stop working
+com.google.android.speech.pumpkin|voice|caution|Hotword model|Hands-free hotword stops working
+com.google.android.tts|voice|caution|Google text-to-speech|Spoken feedback stops working
+com.google.android.backdrop|cast|caution|Google Backdrop|Ambient photos screensaver
+com.google.android.apps.tv.dreamx|cast|caution|Ambient mode screensaver|Google photo screensaver with sponsored slides
+com.google.android.apps.mediashell|cast|caution|Chromecast built-in|Phones can no longer cast to this TV
+com.google.android.gms.cast.receiver|cast|caution|Cast receiver|Phones can no longer cast to this TV
+com.google.android.tv.remote.service|cast|expert|Phone remote service|The Google Home / Google TV phone remote stops working
+com.android.settings.intelligence|preload|caution|Settings suggestions|Search and suggestions inside Settings
+com.google.android.leanbacklauncher.partnercustomizer|ads|safe|Partner rows|Manufacturer rows on the home screen
+com.mediatek.android.leanbacklauncher.partnercustomizer|ads|caution|Partner rows (MediaTek)|Manufacturer rows; on a few boards it also maps the Input key
+com.realtek.leanbacklauncher.partnercustomizer|ads|caution|Partner rows (Realtek)|Manufacturer rows; on a few boards it also maps the Input key
+com.mediatek.tv.retaildemo|preload|safe|Retail demo (MediaTek)|Shop demo mode
+fusion.android.tv.demo|preload|expert|Fusion demo app|Shop demo, but on Beko, EKO and Hisense boards it handles the Input key
+
+## ACR (automatic content recognition)
+tv.samba.ssm|acr|safe|Samba TV ACR service|Recognises what is on screen and reports it
+tv.samba.ssm.ui|acr|safe|Samba Interactive TV|Consent screen and overlays for Samba ACR
+com.tcl.samba|acr|safe|Samba TV (TCL)|TCL's Samba ACR client
+tv.inscape.tvclient.inscapeacr|acr|safe|Inscape ACR|Recognises what is on screen and reports it
+tv.alphonso.alphonso_eula|acr|safe|Alphonso ACR|Recognises what is on screen and reports it
+tv.anoki.acr.anokiacroptin|acr|safe|Anoki ACR opt-in|Consent screen for Anoki content recognition
+tv.anoki.acr.controller|acr|safe|Anoki ACR controller|Recognises what is on screen and reports it
+com.skyworth.aisense|acr|safe|Coocaa / Skyworth AI Sense|Content recognition
+com.smartdevice.acr.recommendation|acr|safe|Smartdevice ACR recommendations|Recommendations driven by content recognition
+com.hisense.evservice|acr|safe|Hisense Enhanced Viewing|ACR-style viewing-data service
+com.vt.tv.evservice|acr|safe|Hisense Enhanced Viewing (VT)|ACR-style viewing-data service
+com.tcl.ttvs|acr|expert|TCL TTVS (hosts Samba frames)|Contains Samba ACR, but is also the firmware updater on some TCL boards
+com.amazon.tv.acr|acr|safe|Amazon ACR|Recognises what is on screen and reports it
+
+## Sony
+com.sony.dtv.promos|ads|safe|Sony Promos|Promotional tiles and banners
+com.sony.dtv.sonyselect|ads|safe|Sony Select|Promoted apps shelf
+com.sony.dtv.discovery|ads|safe|Sony Discover bar|Content promotion bar
+com.sony.dtv.bivlinfo|ads|safe|Sony Discover feeds|Feeds the Discover bar
+com.sony.dtv.recommendationservice|ads|safe|Sony recommendations|Sony content recommendations
+com.sony.dtv.sonytab|ads|safe|Sony tab|Sony tab on the Google TV home screen
+com.sony.dtv.tvlaunchercustomizer|ads|caution|Sony home customiser|Sony's additions to the stock home rows
+android.autoinstalls.config.sony.bravia|ads|safe|Sony auto-install|Silently installs promoted partner apps
+com.sonyericsson.idd.agent|telemetry|safe|Sony usage data agent|Usage statistics to Sony
+com.sony.dtv.da.service|telemetry|safe|Sony device agent|Remote diagnostics agent
+com.qterics.da.product|telemetry|safe|Qterics device agent|Third-party device management and diagnostics
+com.sony.dtv.usercontext|telemetry|safe|Sony user context|User context provider
+com.sony.dtv.sonybugreportsys|telemetry|safe|Sony bug reports|Bug report collection
+com.sony.dtv.customersupport|preload|safe|Sony customer support|Support app
+com.sony.dtv.smarthelp|preload|safe|Sony Smart Help|Help app
+com.sony.dtv.imanual|preload|caution|Sony i-Manual|On-screen manual
+com.sony.dtv.helpguidecontents|preload|caution|Sony help guide|On-screen manual content
+com.sony.dtv.assistantadapter|voice|caution|Sony voice adapter|Sony voice assistant bridge
+com.sony.dtv.multiscreendemo|preload|safe|Multi-screen demo|Shop demo
+com.sony.dtv.demosupport|preload|expert|Sony demo support|Shop demo; removing it is reported to break Settings on some models
+com.sony.dtv.demosystemsupport|preload|expert|Sony demo system support|Shop demo; removing it is reported to break Settings on some models
+com.sony.dtv.demomode|preload|expert|Sony demo mode|Shop demo; removing it is reported to break Settings on some models
+com.sony.dtv.shopsettings|preload|expert|Sony shop settings|Shop demo settings
+com.sony.dtv.b2b.vendorprotocol|preload|safe|B2B vendor protocol|Hotel and signage feature
+com.sony.dtv.b2b.hotelmode|preload|safe|Hotel mode|Hotel feature
+com.sony.dtv.b2b.rs232csupport|preload|safe|RS-232 control|Commercial display feature
+com.sony.dtv.b2b.prosettings|preload|safe|Pro settings|Commercial display feature
+com.sony.dtv.b2b.importexport|preload|safe|Settings import/export|Commercial display feature
+com.sony.dtv.b2b.noderuntime.normal|preload|safe|B2B node runtime|Commercial display feature
+com.sony.dtv.b2b.noderuntime.privilege|preload|safe|B2B node runtime (privileged)|Commercial display feature
+com.sony.dtv.gestureapp|preload|safe|Gesture control|BRAVIA CAM gestures
+com.sony.dtv.distancealert|preload|caution|Proximity alert|BRAVIA CAM distance warning
+com.sony.dtv.sensingcamera.settings|preload|caution|BRAVIA CAM settings|Camera settings
+com.sony.dtv.touchpad.tutorial|preload|safe|Touchpad tutorial|Remote tutorial
+com.sony.dtv.osat.music|preload|caution|Sony USB music|Plays music from USB
+com.sony.huey.dlna.module|cast|caution|Sony DLNA|Network media playback
+com.sony.huey.dlna.renderersettings|cast|caution|Sony DLNA renderer|Network media playback
+com.sonyericsson.dlna|cast|caution|Sony DLNA (legacy)|Network media playback
+com.sony.dtv.networkapp.wifidirect|cast|caution|Sony Wi-Fi Direct|Wi-Fi Direct connections
+
+## TCL
+com.tcl.bootadservice|ads|safe|TCL boot ads|Adverts at power-on
+com.tcl.screenadservice|ads|safe|TCL screen ads|On-screen adverts
+com.tcl.overseasappshow|ads|safe|TCL overseas app ads|Promoted apps
+com.tcl.waterfall.overseas|ads|safe|TCL content portal|Promoted content portal
+com.tcl.channelplus|ads|safe|TCL Channel (free ad channels)|Ad-supported channels
+com.tcl.tv.plus|ads|safe|TCL TV+|Ad-supported channels
+com.tcl.tv.tclhome_passive|ads|safe|TCL Home push|Pushes TCL content at boot
+com.tcl.partnercustomizer|ads|caution|TCL promo rows|Promo rows; may map the Input key on some boards
+com.tcl.messagebox|ads|safe|TCL message box|Promotional messages
+com.tcl.cyberui|ads|safe|TCL content service|Content tiles
+android.autoinstalls.config.tcl.device|ads|safe|TCL auto-install|Silently installs promoted partner apps
+com.tcl.appmarket2|preload|safe|TCL app market|Extra app store
+com.tcl.bi|telemetry|safe|TCL BI analytics|Usage analytics
+com.tcl.logkit|telemetry|safe|TCL LogKit|Log capture and upload
+com.tcl.usagestats|telemetry|safe|TCL usage statistics|Usage analytics
+com.tcl.interactive|telemetry|caution|TCL TIAS service|TCL interactive background service
+com.tcl.useragreement|preload|caution|TCL user agreement|Agreement popup
+com.tcl.guard|preload|safe|TCL Guard|Cleaner / antivirus
+com.tcl.tvweishi|preload|safe|TCL cleaner|Cleaner widget
+com.tcl.esticker|preload|safe|TCL e-sticker|Shop feature stickers
+com.tcl.exhibit|preload|safe|TCL exhibit mode|Shop demo
+com.tcl.hotelmenu|preload|safe|TCL hotel menu|Hotel feature
+com.tcl.usercenter|preload|safe|TCL user centre|TCL account
+com.tcl.dashboard|preload|caution|TCL dashboard|TCL quick panel
+com.tcl.repairguide|preload|safe|TCL repair guide|Support app
+com.tcl.ocean.instructions|preload|safe|TCL instructions|On-screen manual
+com.tcl.ffeducation|preload|safe|TCL far-field tutorial|Voice tutorial
+com.tcl.notereminder|preload|safe|TCL notes|Notes app
+com.tcl.gallery|preload|caution|TCL gallery|Photo viewer
+com.tcl.browser|preload|caution|TCL browser|Web browser
+com.tcl.ui_mediaCenter|preload|caution|TCL media centre|USB media player
+com.tcl.smartalexa|voice|caution|TCL Alexa|Alexa on TCL
+com.tcl.assistant|voice|caution|TCL voice service|TCL voice features
+com.tcl.micmanager|voice|caution|TCL mic manager|Far-field microphone features
+com.tcl.miracast|cast|caution|TCL Miracast|Screen mirroring
+com.tcl.magiconnectfree|cast|caution|TCL MagiConnect|Phone app control
+com.tcl.MultiScreenInteraction_TV|cast|caution|TCL T-Cast|Phone app control
+com.tcl.versionUpdateApp|updates|expert|TCL firmware updater|Stops firmware updates
+com.tcl.initsetup|preload|expert|TCL setup wizard|First-run setup
+
+## Hisense / VIDAA (Android)
+com.hisense.service.ad|ads|safe|Hisense ad service|Adverts
+com.hisense.business.ad|ads|safe|Hisense business ads|Adverts
+com.hisense.service.message|ads|safe|Hisense message push|Promotional push messages
+com.vt.hishow|ads|caution|HiShow|Promoted art and content
+com.vidaa.oemtabcontentprovider|ads|safe|VIDAA tab|Manufacturer tab on the home screen
+net.vidaatv.hisense.android.tv|ads|caution|VIDAA channels|Ad-supported channels
+com.hisense.platformreport|telemetry|safe|Hisense platform report|Usage reporting
+com.hisense.logupload|telemetry|safe|Hisense log upload|Log uploads
+com.hisense.app.logreport|telemetry|safe|Hisense log report|Log uploads
+com.hisense.hitv.das|telemetry|safe|Hisense data reporting|Usage reporting
+com.hisense.storemode|preload|safe|Hisense store mode|Shop demo
+com.vt.storemode|preload|safe|Store mode (VT)|Shop demo
+com.hisense.demonstrate|preload|safe|Hisense demo|Shop demo
+com.hisense.hotelmenu|preload|safe|Hisense hotel menu|Hotel feature
+com.hisense.fte|preload|safe|Hisense first-time setup|First-run wizard
+com.vt.fte|preload|safe|First-time setup (VT)|First-run wizard
+com.hisense.electronictutorial|preload|safe|Hisense tutorial|Tutorial
+com.hisense.hibrowser|preload|caution|Hisense browser|Web browser
+com.hisense.odinbrowser|preload|caution|Hisense Odin browser|Web browser
+com.hisense.tv.protector|preload|safe|Hisense cleaner|Cleaner and turbo mode
+com.vt.tv.protector|preload|safe|Cleaner (VT)|Cleaner and turbo mode
+com.hisense.tv.weather|preload|safe|Hisense weather|Weather app
+com.jamdeo.calendar|preload|safe|Calendar|Calendar app
+com.jamdeo.tv.fte|preload|safe|First-time setup (Jamdeo)|First-run wizard
+com.hisense.alexa|voice|caution|Hisense Alexa|Alexa on Hisense
+com.vt.alexa|voice|caution|Alexa (VT)|Alexa on Hisense
+com.hisense.tv.dlna|cast|caution|Hisense DLNA|Network media playback
+com.vt.tv.dlna|cast|caution|DLNA (VT)|Network media playback
+
+## Philips / TP Vision
+org.droidtv.nettvrecommender|ads|safe|Philips Top Picks|Top Picks promoted row
+org.droidtv.recommendation|ads|safe|Philips recommendations|Promoted content
+org.droidtv.nettv.market|ads|safe|Philips app gallery|Promoted app gallery
+com.zeasn.whalelive|ads|safe|Whale Live|Ad-supported channels
+android.autoinstalls.config.tpv.device|ads|safe|Philips auto-install|Silently installs promoted partner apps
+org.droidtv.candeebug|telemetry|safe|Philips DAC analytics|Usage analytics
+org.droidtv.gel|telemetry|safe|Philips GEL metrics|Metrics collector
+org.droidtv.usagelogger|telemetry|safe|Philips usage logger|Counts boots, key presses, panel usage
+org.droidtv.tv.frameworklogger|telemetry|safe|Philips framework logger|Framework logging
+org.droidtv.demome|preload|safe|Philips demo mode|Shop demo
+org.droidtv.sticker|preload|safe|Philips sticker|Shop feature stickers
+org.droidtv.astrahdplus|preload|safe|Astra HD+|Operator app
+org.droidtv.m7opapp|preload|safe|M7 operator app|Operator app
+org.droidtv.android.fitness|preload|safe|Philips fitness|Fitness app
+com.tpv.nftgallery|preload|safe|NFT gallery|NFT viewer
+org.droidtv.amazonalexa|voice|caution|Philips Alexa|Alexa on Philips
+
+## Xiaomi
+com.miui.tv.analytics|telemetry|safe|Xiaomi analytics|Usage analytics
+com.miui.analytics|telemetry|safe|MIUI analytics|Usage analytics
+com.xiaomi.statistic|telemetry|safe|Xiaomi statistics|Usage analytics
+com.mitv.cloudcontrol|telemetry|safe|Xiaomi cloud control|Remote configuration pushes
+com.mitv.tvhome.atv|ads|safe|PatchWall|Promoted content home
+com.mitv.tvhome.michannel|ads|safe|PatchWall channels|Promoted rows
+com.mitv.tvhome.mitvplus|ads|safe|Xiaomi TV+|Ad-supported channels
+com.mitv.tvhome.oemtab|ads|safe|Xiaomi home tab|Promoted tab
+com.mitv.shoplugin|ads|safe|Xiaomi shop plugin|Shopping promotion
+com.xiaomi.mitv.shop|ads|safe|Xiaomi shop|Shopping app
+com.xm.webcontent|ads|safe|Xiaomi web content|Promoted content
+android.autoinstalls.config.xiaomi.amelie|ads|safe|Xiaomi auto-install|Silently installs promoted partner apps
+com.xiaomi.floatingframe|preload|expert|Xiaomi floating frame|Holds TV input access on some builds
+com.xiaomi.mitv.tvmanager|preload|safe|TV Manager|Cleaner app
+com.xiaomi.mimusic2|preload|safe|Mi Music|Music app
+com.mitv.gallery|preload|caution|Mi Gallery|Photo viewer
+com.mitv.videoplayer|preload|caution|Mi video player|USB video player
+com.xiaomi.mitv.handbook|preload|safe|Xiaomi handbook|Manual
+com.xiaomi.mitv.calendar|preload|safe|Mi Calendar|Calendar
+com.xiaomi.mitv.smartshare|cast|caution|Mi SmartShare|Local casting
+com.mitv.milinkservice|cast|caution|Mi Link|Mi cast; Chromecast keeps working
+com.xiaomi.mitv.updateservice|updates|expert|Xiaomi updater|Stops firmware updates
+
+## Skyworth / Coocaa / Changhong / Haier / other OEMs
+com.tianci.ad|ads|safe|Tianci boot ads|Adverts at power-on
+com.tianci.push|ads|safe|Tianci push|Promotional push messages
+com.tianci.autoinstaller|ads|safe|Tianci auto-installer|Silently installs apps
+com.coocaa.mall|ads|safe|Coocaa mall|Shopping
+com.smartdevice.recommendation|ads|safe|Smartdevice recommendations|Promoted content
+com.smartdevice.leanbacklauncher.customizer|ads|caution|Smartdevice home rows|Manufacturer rows
+com.homwee.store|ads|safe|Homwee store|Promoted app store
+com.homwee.aipont|ads|safe|AI PONT|Promoted content
+com.cltv.fast|ads|safe|CLTV FAST channels|Ad-supported channels
+com.cvte.gaia.ad.service|ads|safe|CVTE ad service|Adverts
+com.xgimi.adservice|ads|safe|XGIMI ad service|Adverts
+com.yunos.advert.service|ads|safe|YunOS ad service|Adverts
+android.autoinstalls.config.homwee|ads|safe|Homwee auto-install|Silently installs promoted partner apps
+android.autoinstalls.config.scbc.device|ads|safe|SCBC auto-install|Silently installs promoted partner apps
+android.autoinstalls.config.skyworth|ads|safe|Skyworth auto-install|Silently installs promoted partner apps
+android.autoinstalls.config.SW|ads|safe|Skyworth auto-install (SW)|Silently installs promoted partner apps
+com.coocaa.sysreport|telemetry|safe|Coocaa system report|Usage reporting
+com.smartdevice.recordactivation|telemetry|safe|Activation recorder|Reports first activation
+com.smartdevice.dailymanage|telemetry|caution|Daily manager|Daily check-in service
+com.vestel.vestelreporter|telemetry|safe|Vestel reporter|Analytics upload
+com.sharplabs.dmt.aas.analyticsservice|telemetry|safe|Sharp analytics|Usage analytics
+jp.co.sharp.av.android.analyticsservice|telemetry|safe|Sharp analytics (JP)|Usage analytics
+com.xgimi.datareporter|telemetry|safe|XGIMI data reporter|Usage analytics
+com.xgimi.bugreportsender|telemetry|safe|XGIMI bug reports|Bug report upload
+com.smartdevice.aftersale|preload|safe|After-sales service|Boot receiver that can push and install APKs
+com.smartdevice.epopplayer|preload|safe|ePop demo player|Shop demo
+com.Smartdevice.emanual|preload|caution|E-manual|On-screen manual
+com.coocaa.demonow.lightining|preload|safe|Demo Now|Shop demo
+com.apps.eshow|preload|safe|E-Show|Shop demo
+com.apps.esticker|preload|safe|E-sticker|Shop feature stickers
+com.haier.activeuser|telemetry|safe|Haier active user|Usage reporting
+com.haier.tvhousekeeper|preload|safe|Haier cleaner|Cleaner app
+com.mstar.android.tv.disclaimercustomization|preload|caution|Disclaimer popups|Legal notices popup
+
+## NVIDIA Shield
+com.nvidia.stats|telemetry|safe|NVIDIA stats|Usage analytics
+com.nvidia.feedback|telemetry|safe|NVIDIA feedback|Feedback reports
+com.nvidia.diagtools|telemetry|safe|NVIDIA diagnostics|Log collector
+com.nvidia.shield.registration|telemetry|safe|SHIELD registration|Registration prompts
+android.autoinstalls.config.nvidia|ads|safe|NVIDIA auto-install|Silently installs promoted apps
+com.nvidia.factorybundling|ads|safe|Factory bundling|Bundled promotions
+com.nvidia.shield.welcome|preload|safe|SHIELD welcome|Welcome tour
+com.nvidia.shield.beta|preload|safe|SHIELD beta|Beta programme
+com.nvidia.shieldbeta|preload|safe|SHIELD beta (legacy)|Beta programme
+com.nvidia.tegrazone3|preload|caution|NVIDIA Games|GeForce NOW and games hub
+com.nvidia.ota|updates|expert|SHIELD updates|Stops firmware updates
+
+## Amazon Fire TV
+com.amazon.kso.blackbird|ads|safe|Ad sync|Sponsored banner and row sync
+com.amazon.sneakpeek|ads|safe|Sneak Peek|Promoted trailers
+com.amazon.hybridadidservice|ads|safe|Advertising ID service|Advertising identifier
+com.amazon.media.recommendations|ads|safe|Media recommendations|Promoted content
+com.amazon.providers.contentsupport|ads|safe|Content support|Promoted content provider
+com.amazon.tv.easyupgrade|ads|safe|Easy Upgrade|Device upgrade promotions
+com.amazon.shoptv.client|ads|safe|Shop TV|Shopping
+com.amazon.shoptv.firetv.client|ads|safe|Shop TV (Fire TV)|Shopping
+com.amazon.hedwig|ads|safe|Fire TV Channels|Ad-supported channels
+com.amazon.uxnotification|ads|safe|Promotional notifications|Amazon promotional notices
+com.amazon.systemnotices|ads|safe|System notices|Amazon notices
+com.amazon.tv.releasenotes|ads|safe|What's new|Release notes popups
+com.amazon.tv.earlyaccess|ads|safe|Early access|Early access promotion
+com.amazon.minitv.android.app|ads|safe|miniTV|Ad-supported video
+com.amazon.tv.democontent.provider|preload|safe|Demo content|Shop demo
+com.amazon.device.telemetry.emitter|telemetry|safe|Telemetry emitter|Device telemetry
+com.amazon.client.metrics.api|telemetry|safe|Client metrics API|Usage metrics
+com.amazon.tv.fw.metrics|telemetry|safe|Framework metrics|Usage metrics
+com.amazon.wirelessmetrics.service|telemetry|safe|Wireless metrics|Wi-Fi metrics
+com.amazon.perfcollection|telemetry|safe|Performance collection|Performance data
+com.amazon.perfc|telemetry|safe|Performance collector|Performance data
+com.amazon.dp.logger|telemetry|safe|DP logger|Event logging
+com.amazon.ceviche|telemetry|safe|Data pipelines|Data collection pipelines
+com.amazon.livedeviceservice|telemetry|safe|Live device service|Device reporting
+com.amazon.privacypassservice|telemetry|safe|Privacy Pass|Token service
+com.amazon.wifilocker|telemetry|safe|Wi-Fi Locker|Uploads saved Wi-Fi passwords to Amazon
+com.amazon.ftvspatial|telemetry|safe|Spatial sensing|Presence and indoor location sensing
+com.amazon.neo.minerva|telemetry|safe|Minerva|Metrics
+com.amazon.neo.minerva.logcat|telemetry|safe|Minerva logcat|Log collection
+com.amazon.connectivitydiag|telemetry|safe|Connectivity diagnostics|Network diagnostics
+com.amazon.device_remote_config_sync_service|telemetry|caution|Remote config sync|Remote configuration pushes
+com.amazon.aca|telemetry|caution|Alexa client analytics|Alexa re-enables it at boot on some models
+com.amazon.tv.alexaalerts|voice|caution|Alexa alerts|Alexa alarms and timers
+com.amazon.tv.alexanotifications|voice|caution|Alexa notifications|Alexa notifications
+com.amazon.audiohome|voice|caution|Alexa audio home|Multi-room audio
+com.amazon.tahoe|preload|caution|Amazon Kids|Kids profiles
+com.amazon.bueller.music|preload|caution|Amazon Music|Music app
+com.amazon.bueller.photos|preload|caution|Amazon Photos|Photos app
+com.amazon.gamehub|preload|caution|Game hub / Luna|Cloud gaming
+com.amazon.tmm.tutorial|preload|safe|Tutorial|Tutorial
+com.amazon.storm.lightning.tutorial|preload|safe|Tutorial (remote)|Tutorial
+com.amazon.ods.kindleconnect|preload|safe|Kindle connect|Kindle pairing
+com.amazon.tv.website_launcher|preload|safe|Website shortcuts|Website tiles
+com.amazon.tv.ftvambient|cast|caution|Ambient screensaver|Ambient mode, also carries adverts
+com.amazon.cast.sink|cast|caution|Miracast|Screen mirroring
+com.amazon.awvflingreceiver|cast|caution|Fling receiver|Casting from phones
+com.amazon.tv.forcedotaupdater.v2|updates|caution|Forced updater|Forces firmware updates
+
+## Streaming apps people often do not use (never pre-ticked)
+com.netflix.ninja|streaming|caution|Netflix|You can no longer open Netflix
+com.amazon.amazonvideo.livingroom|streaming|caution|Prime Video|Also removes its home-screen banner artwork
+com.disney.disneyplus|streaming|caution|Disney+|You can no longer open Disney+
+com.google.android.youtube.tv|streaming|caution|YouTube|Phone casting to YouTube stops; its remote button does nothing
+com.spotify.tv.android|streaming|caution|Spotify|Music app
+com.wbd.stream|streaming|caution|Max|Streaming app
+tv.pluto.android|streaming|caution|Pluto TV|Ad-supported channels
+com.tubitv|streaming|caution|Tubi|Ad-supported streaming
+com.tubitv.ott|streaming|caution|Tubi|Ad-supported streaming
+tv.wuaki.apptv|streaming|caution|Rakuten TV|Streaming app
+com.hulu.livingroomplus|streaming|caution|Hulu|Streaming app

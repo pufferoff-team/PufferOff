@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>PufferOff</AssemblyName>
+    <ApplicationIcon>Assets\PufferOff.ico</ApplicationIcon>
+    <RootNamespace>PufferOff.App</RootNamespace>
+    <Version>0.1.0</Version>
+    <Product>PufferOff</Product>
+    <Authors>PufferOff Team</Authors>
+    <Company>PufferOff Team</Company>
+    <Copyright>© PufferOff Team</Copyright>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NoWarn>$(NoWarn);WFO5001</NoWarn>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <!-- Release builds carry no debug info, so no build-machine path ends up inside the binaries. -->
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\PufferOff.ico" LogicalName="PufferOff.ico" />
+    <EmbeddedResource Include="Assets\logo.png" LogicalName="logo.png" />
+    <ProjectReference Include="..\PufferOff.Core\PufferOff.Core.csproj" />
+  </ItemGroup>
+</Project>

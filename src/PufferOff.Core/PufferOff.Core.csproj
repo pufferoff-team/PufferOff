@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>PufferOff.Core</RootNamespace>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- Release builds carry no debug info, so no build-machine path ends up inside the binaries. -->
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Catalog\*.txt" LogicalName="catalog.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Certs\*.pem" LogicalName="cert.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Attribution\attributions.json" LogicalName="attribution.attributions.json" />
+    <EmbeddedResource Include="Attribution\Licenses\*.txt" LogicalName="license.%(Filename)%(Extension)" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.0" />
+    <PackageReference Include="SSH.NET" Version="2026.0.1" />
+  </ItemGroup>
+</Project>

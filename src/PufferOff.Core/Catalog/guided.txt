@@ -1,0 +1,51 @@
+# platform | category | title | where to find it on the TV | note
+# Menu steps that no tool can do over the network. PufferOff walks the user through the ticked ones.
+samsung|acr|Viewing Information Services: off|Settings > All Settings > General & Privacy > Terms & Privacy > Viewing Information Services. On 2016-2019 sets: Settings > Support > Terms & Policies|This is Samsung's ACR
+samsung|ads|Interest-Based Advertisements: off|Settings > All Settings > General & Privacy > Terms & Privacy > Interest-Based Advertisements Service|Ads become generic
+samsung|ads|Reset PSID|Same Terms & Privacy page, last row|Gives the TV a new advertising identifier
+samsung|ads|Customization Service: off|Settings > All Settings > General & Privacy > Terms & Privacy > Customization Service|Stops personalised suggestions
+samsung|ads|Autorun Smart Hub: off|Settings > All Settings > Advanced Features > Start Screen Option > Start with Smart Hub Home. Older: General > Smart Features|The TV starts on the last source instead of the promoted home screen
+samsung|telemetry|Diagnostic data: off|Settings > All Settings > General & Privacy > Terms & Privacy > Diagnostic data (names vary by region)|Some regions fold this into the general terms
+samsung|voice|Voice wake-up: off|Settings > All Settings > General & Privacy > Voice > Bixby voice settings > Voice wake-up|The remote mic button still works
+samsung|preload|Delete unused apps|Apps > gear icon > select app > Delete. Greyed-out apps cannot be deleted by Samsung's design|Do NOT use "Reset Smart Hub": it can break sign-in and leave sideloaded apps unlaunchable
+samsung|updates|Auto software update: off|Settings > All Settings > Support > Software Update > Auto Update (turn off). Older sets: Menu > Support > Software Update|No command can do this on retail sets. Manual "Update Now" stays in the same menu; this only stops the TV updating itself overnight
+
+lg|acr|Live Plus: off|Settings > All Settings > General > System > Additional Settings > Live Plus. 2025 and later: Settings > Support > Privacy & Terms > User Agreements|This is LG's ACR
+lg|acr|Viewing Information agreement: decline|Settings > Support > Privacy & Terms > User Agreements > Viewing Information|ACR needs this consent
+lg|ads|Limit AD Tracking: on, then Reset AD ID|Settings > General > System > Additional Settings > Advertisement|Ads become generic
+lg|ads|Interest-Based & Cross-Device Advertising: decline|Settings > Support > Privacy & Terms > User Agreements|
+lg|ads|Home Promotion and Content Recommendation: off|Settings > General > System > Additional Settings > Home Settings|Removes promoted tiles
+lg|ads|Screen saver promotion: off|Settings > General > System > Additional Settings > Screen Saver Promotion|
+lg|voice|Voice Information agreement: decline|Settings > Support > Privacy & Terms > User Agreements > Voice Information|Voice search stops working
+lg|voice|Hands-free voice: off|Settings > General > AI Service > Voice Recognition|
+
+roku|acr|Use info from TV inputs: off|Settings > Privacy > Smart TV Experience|This is Roku's ACR
+roku|ads|Personalize ads: off|Settings > Privacy > Advertising|
+roku|ads|Reset advertising identifier|Settings > Privacy > Advertising|
+roku|voice|Microphone access for channels: never|Settings > Privacy > Microphone|
+roku|ads|Featured Free and promoted rows: hide|Settings > Home screen|Choices vary by version
+roku|telemetry|Control by mobile apps: limited|Settings > System > Advanced system settings > Control by mobile apps|Also stops other devices on the network controlling the TV
+
+vizio|acr|Viewing Data: off|Settings > Admin & Privacy > Viewing Data (older: System > Reset & Admin)|This is Vizio's ACR
+vizio|ads|Limit Ad Tracking: on|Settings > Admin & Privacy > Advertising|
+vizio|ads|Reset TV advertiser ID|Settings > Admin & Privacy > Advertising|
+vizio|ads|Viewing data linking: off|Settings > Admin & Privacy, the "link Viewing Data" switch|
+
+vidaa|acr|Enhanced Viewing: off|Settings > System > Advanced Settings > Enhanced Viewing Settings|This is VIDAA's ACR
+vidaa|ads|Personalised ads: off|Settings > System > Advanced Settings > Personalised Ads|
+vidaa|telemetry|Disclaimer and Privacy: withdraw optional consents|Settings > Support > Disclaimer and Privacy|
+vidaa|voice|Hands-free voice: off|Settings > System > Voice Service|
+
+android|ads|Delete advertising ID|Settings > Privacy > Ads > Delete advertising ID. Some firmware only offers a new ID|
+android|telemetry|Usage & diagnostics: off|Settings > Device Preferences > Usage & diagnostics (Google TV: Settings > Privacy)|
+android|ads|Home screen autoplay previews: off|Settings > Accounts & sign-in > your account > Apps only mode. Android TV: Home screen > Enable video previews|Removes most promoted rows on Google TV
+android|updates|Automatic system updates: off|Settings > System > Developer options > Automatic system updates (turn off). Developer options appears once debugging is on|Belt-and-braces with the Automatic system updates toggle; some makers only honour this menu switch
+sony|acr|Samba Interactive TV: off|Settings > Initial setup or Privacy > Samba Interactive TV (only if your model has it)|This is Sony's ACR
+
+firetv|ads|Interest-based ads: off|Settings > Preferences > Privacy Settings > Interest-based Ads|
+firetv|telemetry|Device usage data: off|Settings > Preferences > Privacy Settings > Device Usage Data|
+firetv|telemetry|Collect app usage data: off|Settings > Preferences > Privacy Settings > Collect App Usage Data|
+firetv|acr|Over-the-air viewing data: off|Settings > Preferences > Privacy Settings (Fire TV smart TVs only)|
+
+vega|ads|Interest-based ads: off|Settings > Preferences > Privacy Settings|Vega OS is not Android, so nothing can be changed over the network
+vega|telemetry|Device usage data: off|Settings > Preferences > Privacy Settings|

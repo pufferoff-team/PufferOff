@@ -1,0 +1,12 @@
+# Build output
+bin/
+obj/
+dist/
+
+# IDE / OS / tooling cruft
+.vs/
+.claude/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
